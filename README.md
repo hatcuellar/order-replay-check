@@ -50,6 +50,12 @@ After undo: ['B']
   A subsequent edit or missing order blocks the entire undo. Identical
   replays do not acquire ownership of existing records.
 
+## What if an order never reaches the importer?
+
+[Five orders in the source, two in the report](POLLING.md) shows how a
+timestamp cursor can skip late orders. Run the same poll four ways and
+check the missing IDs against the source.
+
 ## Scope
 
 This is a small-batch exercise with synthetic data. It assumes a dedicated
